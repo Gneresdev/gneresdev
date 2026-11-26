@@ -1,11 +1,4 @@
 ### Olá, eu sou o Gustavo! 👋
-
-- 🎓 Atualmente estou estudando Engenharia de Software na Cruzeiro do Sul. 2º Semestre!
-- 😄 Pronomes: Ele/Dele
-- 🌎 Brasileiro, PT-EN.
-- ❤️ Apaixonado por tecnologia, jiu-jitsu e basquete!
--  Aqui no meu Github, você vai encontrar meus projetos, estudos, e acompanhar minha evolução como desenvolvedor/programador
-
 ## Ranking das linguagens mais utilizadas por mim!
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gneresdev&layout=compact)
